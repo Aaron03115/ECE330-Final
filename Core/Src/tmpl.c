@@ -28,15 +28,12 @@
 // character table from seg7.c (common anode, so the patterns are inverted)
 extern unsigned char _7SEG_ASCII[];
 
-/* ========================================================================== */
-/* Hardware configuration -- CHECK THESE AGAINST YOUR BOARD                    */
-/* ========================================================================== */
-#define SWITCH_IDR          (GPIOB->IDR)  // ASSUMED: the 16 slide switches are on PB0..PB15
+#define SWITCH_IDR          (GPIOB->IDR)  // the 16 slide switches are on PB0..PB15
 #define SW_MAP_SELECT       (1u << 0)     // SW0 selects horizontal (0) / vertical (1) map
 #define BUTTON_IDR          (GPIOC->IDR)  // push buttons PC10 and PC11
 #define BUTTON_FIRE_BIT     10            // PC10: place / fire / continue
 #define BUTTON_CLEAR_BIT    11            // PC11: clear my boats
-#define BUTTON_ACTIVE_LEVEL 1             // ASSUMED: a pressed button reads 1 (set to 0 if it reads 0)
+#define BUTTON_ACTIVE_LEVEL 1             // a pressed button reads 1 (set to 0 if it reads 0)
 #define POT_X_INVERT        0             // 1 = reverse the left/right direction of the column pot
 #define POT_Y_INVERT        0             // 1 = reverse the up/down direction of the row pot
 
